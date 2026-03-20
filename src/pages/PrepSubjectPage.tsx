@@ -15,7 +15,9 @@ const tabs = [
 type TabKey = (typeof tabs)[number]["key"];
 
 const PrepSubjectPage = () => {
-  const { type, subjectId } = useParams<{ type: string; subjectId: string }>();
+  const { subjectId } = useParams<{ subjectId: string }>();
+  const location = window.location.pathname;
+  const type = location.startsWith("/gate") ? "gate" : "upsc";
   const [activeTab, setActiveTab] = useState<TabKey>("syllabus");
   const { toggle, isBookmarked } = useBookmarks();
 

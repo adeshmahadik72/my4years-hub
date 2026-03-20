@@ -1,11 +1,5 @@
-import Header from "@/components/Header";
 import Dashboard from "@/components/Dashboard";
 
-const Index = () => (
-  <div className="min-h-screen bg-background">
-    <Header />
-    <Dashboard />
-  </div>
-);
+const Index = () => <Dashboard />;
 
 export default Index;
